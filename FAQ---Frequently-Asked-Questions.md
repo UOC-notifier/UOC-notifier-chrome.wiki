@@ -4,10 +4,26 @@ Mantengamos la calma! Esta extensión ha sido desarrollada por una sola persona 
 
 ### Solución de errores ###
 
-1. Comprueba que tienes la última versión. Compara la versión del [gestor de extensiones](chrome://extensions/) con la versión de la [Chrome Web Store](https://chrome.google.com/webstore/detail/uoc-notifier/beiebnelcljchfoehaogncobmpelndgh). Si no és la última actualiza la versión.
+#### Comprueba que tienes la última versión####
+Compara la versión que encontrarás en las opciones de la extensión con la de [Chrome Web Store](https://chrome.google.com/webstore/detail/uoc-notifier/beiebnelcljchfoehaogncobmpelndgh).
 
-2. Comprueba que el usuario y password de la opciones són correctos. Entra en la UOC por el método tradicional y comprueba que no te ha caducado la contraseña.
+Si no és la última versión actualiza. Hay dos maneras:
 
-3. Si sigues con errores: Abre las opciones de UOC notifier y abre la consola Javascript (con F12, pestaña console). Haz clic en el botón de guardar las opciones y espera a que acabe todo el proceso (cuando en la consola deje de aparecer texto nuevo).
+1. Esperar
+2. Entrar en el [gestor de extensiones](chrome://extensions/), activar el modo desarrollador y usar el botón de actualizar las extensiones.
 
-4. Abre una [Issue](https://github.com/crazyserver/UOC-notifier/issues) y adjunta un pantallazo y/o la salida de la consola, junto con el error que tienes... y espera respuesta! :D
+#### Comprueba que el usuario y password ####
+
+* Entra en las opciones y comprueba que son correctos són correctos.
+* Entra en la UOC por el método tradicional y comprueba que no te ha caducado la contraseña.
+
+#### Reporta el error ####
+
+Si todavía no puedes usar la extensión o ves algún error:
+
+* Abre una [Issue](https://github.com/crazyserver/UOC-notifier/issues) y descríbenos tu error.
+* Adjunta un pantallazo y/o la salida de la consola de javascript:
+ * Abre las opciones de UOC notifier
+ * Abre también la consola Javascript (con F12, pestaña console).
+ * Haz clic en el botón de guardar las opciones y espera a que acabe todo el proceso (cuando en la consola deje de aparecer texto nuevo).
+* ... y espera respuesta! :D
