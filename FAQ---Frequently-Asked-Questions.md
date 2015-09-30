@@ -12,7 +12,7 @@ Si no és la última versión actualiza. Hay dos maneras:
 1. Esperar
 2. Entrar en el [gestor de extensiones](chrome://extensions/), activar el modo desarrollador y usar el botón de actualizar las extensiones.
 
-#### Comprueba que el usuario y password ####
+#### Comprueba el usuario y password ####
 
 * Entra en las opciones y comprueba que son correctos són correctos.
 * Entra en la UOC por el método tradicional y comprueba que no te ha caducado la contraseña.
