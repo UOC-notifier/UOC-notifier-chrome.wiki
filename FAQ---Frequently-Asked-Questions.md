@@ -4,6 +4,9 @@ Mantengamos la calma! Esta extensión ha sido desarrollada por una sola persona 
 
 ### Solución de errores ###
 
+#### Comprueba que la UOC funciona... ####
+Hay muchas veces que los errores en la UOC repercuten en la extensión. Entra en la UOC y mira que todo funciona!
+
 #### Comprueba que tienes la última versión####
 Compara la versión que encontrarás en las opciones de la extensión con la de [Chrome Web Store](https://chrome.google.com/webstore/detail/uoc-notifier/beiebnelcljchfoehaogncobmpelndgh).
 
