@@ -27,6 +27,6 @@ Si todavía no puedes usar la extensión o ves algún error:
 * Abre una [Issue](https://github.com/crazyserver/UOC-notifier/issues) y descríbenos tu error.
 * Adjunta un pantallazo y/o la salida de la consola de javascript:
  * Abre las opciones de UOC notifier
- * Abre también la consola Javascript (con F12, pestaña console).
+ * Abre también la consola Javascript (con la tecla F12 o Cmd+Opt+J [mac]). Ir a la pestaña console.
  * Haz clic en el botón de guardar las opciones y espera a que acabe todo el proceso (cuando en la consola deje de aparecer texto nuevo).
 * ... y espera respuesta! :D
